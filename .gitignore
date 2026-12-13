@@ -1,0 +1,16 @@
+node_modules/
+dist/
+examples/
+.DS_Store
+*.log
+*.docx
+*.xlsx
+*.pptx
+*.docm
+*.xlsm
+*.pptm
+.env*
+
+!samples/Garden-guide.docx
+!samples/Workshop-plan.xlsx
+!samples/Open-day.pptx
