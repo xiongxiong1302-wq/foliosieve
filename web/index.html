@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-__HASH__'; style-src 'unsafe-inline'; worker-src blob:; img-src data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>FolioSieve</title>
+  <style>__CSS__</style>
+</head>
+<body>
+  <svg aria-hidden="true" class="defs" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3c3 2 6 3 9 3 0 8-2 12-9 15C5 18 3 14 3 6c3 0 6-1 9-3Z"/><path d="m8 12 3 3 5-6"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 4v16M4 12h16"/></symbol>
+    <symbol id="i-upload" viewBox="0 0 24 24"><path d="M12 16V3M7 8l5-5 5 5M4 15v4c0 1 .6 2 2 2h12c1.4 0 2-1 2-2v-4"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 16V3M7 11l5 5 5-5M4 16v3c0 1 .6 2 2 2h12c1.4 0 2-1 2-2v-3"/></symbol>
+    <symbol id="i-question" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9 9a3 3 0 0 1 6 0c0 2-3 2-3 5m0 3h.01"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+    <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12c4-9 16-9 20 0-4 9-16 9-20 0Z"/><circle cx="12" cy="12" r="3"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+  </svg>
+  <header><nav class="wrap">
+    <div class="brand">
+      <svg width="36" height="38" viewBox="0 0 36 38" aria-hidden="true">
+        <path fill="#143e35" d="M1 8 21 1l14 6-21 8zM1 13l13 6 21-8v6l-21 8L1 19z"/>
+        <path fill="#24876d" d="m1 23 13 6 21-8v6l-21 8-13-6z"/>
+        <circle cx="27" cy="32" r="3" fill="#d48836"/>
+      </svg>FolioSieve
+    </div>
+    <div class="actions">
+      <button id="help" class="link"><svg class="ic"><use href="#i-question"/></svg><span data-t="how"></span></button>
+      <div class="lang"><button id="en" lang="en">EN</button><button id="zh" lang="zh">中文</button></div>
+    </div>
+  </nav></header>
+  <main class="wrap" id="main">
+    <input hidden type="file" id="picker" accept=".docx,.xlsx,.pptx,.docm,.xlsm,.pptm" multiple>
+    <div id="alert" role="alert" hidden></div>
+    <section id="start">
+      <div class="hero">
+        <div class="intro">
+          <div class="eyebrow"><span class="pulse"></span><span data-t="kicker"></span></div>
+          <h1><span data-t="lead"></span><em data-t="accent"></em></h1>
+          <p data-t="sub"></p>
+        </div>
+        <svg class="art" viewBox="0 0 340 224" aria-hidden="true">
+          <defs>
+            <pattern id="dots" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1.2" fill="#a8c5b3"/></pattern>
+            <clipPath id="zoom"><circle cx="218" cy="102" r="43"/></clipPath>
+          </defs>
+          <path fill="url(#dots)" d="M157 24h152v122H157zM23 93h130v116H23z"/>
+          <g stroke="#203e34" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">
+            <g transform="rotate(-17 151 119)">
+              <rect x="88" y="50" width="134" height="156" rx="6" fill="#173f34"/>
+              <rect x="82" y="44" width="134" height="156" rx="6" fill="#63b99a"/>
+              <rect x="62" y="71" width="34" height="26" rx="3" fill="#ffc45e"/>
+              <path d="M71 80h13m-13 7h10"/>
+            </g>
+            <g transform="rotate(-6 151 119)">
+              <rect x="91" y="35" width="138" height="158" rx="6" fill="#d3ebd8"/>
+              <path d="M98 185h124" stroke="#6b9b82"/>
+            </g>
+            <g transform="rotate(7 175 113)">
+              <path d="M113 27q0-5 5-5h99l35 34v119q0 6-6 6H118q-5 0-5-6z" fill="#fffef5"/>
+              <path d="M217 22v30q0 4 4 4h31" fill="#ffd37d"/>
+              <rect x="132" y="46" width="33" height="10" fill="#30826b" stroke="none" rx="2"/>
+              <path d="M133 72h73m-73 13h95m-95 13h95m-95 13h62m-62 27h45m-45 12h77" stroke-width="3.4" stroke="#72998a"/>
+              <rect x="128" y="93" width="80" height="11" rx="2" fill="#ffbe4b" opacity=".8" stroke="none"/>
+            </g>
+            <path d="m252 138 42 46q6 7 13 0l3-3q4-5-2-11l-45-43" fill="#1e5948"/>
+            <path d="m275 157 9-9m-16 2 9-9" stroke="#bcdfb7"/>
+            <circle cx="218" cy="102" r="53" fill="#28745f"/>
+            <circle cx="218" cy="102" r="44" fill="#eff9ea"/>
+            <g clip-path="url(#zoom)" transform="translate(0 0)">
+              <g transform="rotate(7 218 102)">
+                <path d="M156 79h92m-90 20h107m-114 20h85m-76 20h115" stroke="#608a7a" stroke-width="5"/>
+                <path d="M164 99h99" stroke="#ffd176" stroke-width="16"/>
+                <path d="M172 99h56" stroke-width="5"/>
+              </g>
+              <path d="M190 79q7-10 21-11" stroke="white" stroke-width="6"/>
+            </g>
+            <path d="m53 36 4 13 13 4-13 4-4 14-4-14-13-4 13-4z" fill="#ffcb68"/>
+            <path d="M290 32v19m-10-9h20M39 155v13m-7-7h14" stroke="#30826b" stroke-width="3"/>
+          </g>
+        </svg>
+      </div>
+      <div class="tray">
+        <div id="drop">
+          <div class="up"><svg class="ic"><use href="#i-upload"/></svg></div>
+          <div class="prompt"><h2 data-t="drop"></h2>
+          <div class="formats"><b>DOCX</b><b>XLSX</b><b>PPTX</b><span data-t="max"></span></div></div>
+          <button id="choose" class="primary"><span data-t="choose"></span><svg class="ic"><use href="#i-plus"/></svg></button>
+        </div>
+        <div class="samplebar">
+          <button class="link" id="demo"><span data-t="demo"></span><svg class="ic"><use href="#i-arrow"/></svg></button>
+          <span class="local"><svg class="ic"><use href="#i-shield"/></svg><span data-t="local"></span></span>
+        </div>
+      </div>
+      <div class="labelled"><h2 data-t="cover"></h2><button class="link" id="rules" data-t="all"></button></div>
+      <div class="types" id="types"></div>
+    </section>
+    <section id="progress" hidden aria-live="polite">
+      <h2 id="stage"></h2><progress id="bar"></progress>
+      <button id="cancel" class="outline" data-t="cancel"></button>
+    </section>
+    <section id="results" hidden>
+      <div class="results-head">
+        <div><div class="eyebrow" id="batch"></div><h1 tabindex="-1" id="headline"></h1>
+        <p class="muted" id="summary"></p></div>
+        <div class="actions"><button class="outline" id="clear" data-t="clear"></button>
+        <button class="primary" id="export"><svg class="ic"><use href="#i-download"/></svg><span data-t="export"></span></button></div>
+      </div>
+      <div class="review-grid">
+        <aside><div id="files"></div></aside>
+        <article id="findings" aria-live="polite"></article>
+      </div>
+      <p class="caution" data-t="limit"></p>
+    </section>
+    <footer><span>FolioSieve &nbsp; v__VERSION__</span><button id="notice" class="link" data-t="notice"></button></footer>
+  </main>
+  <dialog id="dialog" aria-labelledby="dialog-title">
+    <div class="dtop"><h2 id="dialog-title"></h2><button class="icon" id="close"><svg class="ic"><use href="#i-x"/></svg></button></div>
+    <div id="body"></div>
+  </dialog>
+  <script>__SCRIPT__</script>
+</body>
+</html>
